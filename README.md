@@ -16,8 +16,10 @@ A production-ready Retrieval-Augmented Generation (RAG) application built with L
 🏗️ System Architecture
 
 
+<img width="787" height="360" alt="diagram (2)" src="https://github.com/user-attachments/assets/296a81f9-90a5-4109-8cf7-d33b2f98a7f4" />
+
 <img width="552" height="160" alt="diagram" src="https://github.com/user-attachments/assets/545120b5-b7ad-44e1-80bb-6ce1c929fa0d" />
-Download diagram SVG
+
 
 🛠️ Tech Stack
 
