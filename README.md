@@ -94,5 +94,7 @@ Use code with caution.
 #### 🔮 Future Improvements
 
 • Add persistent disk storage for FAISS (save_local / load_local) so embeddings persist across server restarts.
+
 • Implement hybrid search (BM25 + FAISS) and re-ranking to improve retrieval precision on technical documents.
+
 • Add conversational memory (create_history_aware_retriever) for multi-turn follow-up questions.
