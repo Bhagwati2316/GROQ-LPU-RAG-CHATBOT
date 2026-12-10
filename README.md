@@ -9,8 +9,11 @@ A production-ready Retrieval-Augmented Generation (RAG) application built with L
 #### 🎯 Why This Project Matters
 
 • Sub-Second Inference Latency: Powered by Groq's LPU (qwen/qwen3.8-27b), achieving end-to-end retrieval and generation times of ~0.7s – 1.8s.
+
 • Zero-Cost, Private Document Indexing: Uses Ollama (nomic-embed-text) to generate dense vector embeddings locally—eliminating third-party embedding API costs and keeping sensitive documents on-premise.
+
 • Hallucination Control & Source Transparency: Enforces strict context-only prompting and surfaces the exact retrieved PDF chunks in an expandable UI drawer for instant verification.
+
 • Production Observability: Integrated with LangSmith to trace retrieval_chain execution waterfalls, monitor token consumption, and debug retrieval quality in real time.
 
 #### 🏗️ System Architecture
