@@ -34,10 +34,9 @@ A production-ready Retrieval-Augmented Generation (RAG) application built with L
 
 #### 🚀 Setup & Installation
 
-
 ##### 1. Prerequisites
 
-• Python 3.10+
+• Python 3.11
 • Ollama installed locally
 • API keys for Groq and LangSmith
 
@@ -46,7 +45,6 @@ A production-ready Retrieval-Augmented Generation (RAG) application built with L
 Run the following command in your terminal to download the embedding model:
 bash
 ollama pull nomic-embed-text
-Use code with caution.
 
 ##### 3. Clone & Install Dependencies
 
@@ -55,7 +53,8 @@ git clone https://github.com/<your-username>/groq-ollama-rag-chatbot.git
 cd groq-ollama-rag-chatbot
 
 python -m venv venv
-# Windows:
+
+##### Windows:
 venv\Scripts\activate
 pip install -r requirements.txt
 Use code with caution.
@@ -79,7 +78,6 @@ Use code with caution.
 3. Click "Generate Embeddings" to index the documents into FAISS, then enter your query.
 
 #### 📊 Observability & Screenshots
-
 
 • Interactive RAG Interface: Shows real-time answers alongside expandable source document chunks.
 
