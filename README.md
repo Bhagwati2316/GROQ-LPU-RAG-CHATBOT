@@ -87,9 +87,10 @@ Use code with caution.
 📊 Observability & Screenshots
 
 
-
-
 • Interactive RAG Interface: Shows real-time answers alongside expandable source document chunks.
+
+<img width="763" height="821" alt="image" src="https://github.com/user-attachments/assets/ac593aeb-a022-4405-8847-49241e494754" />
+
 • LangSmith Monitoring: Tracks step-by-step latency (0.76s–1.84s), prompt inputs, retrieved context, and token metrics.
 
 
