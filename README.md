@@ -86,9 +86,14 @@ Use code with caution.
 
 📊 Observability & Screenshots
 
-(Tip: Upload your Streamlit UI and LangSmith trace screenshots into an assets/ folder in your repo and link them here!)
+
+
+
 • Interactive RAG Interface: Shows real-time answers alongside expandable source document chunks.
 • LangSmith Monitoring: Tracks step-by-step latency (0.76s–1.84s), prompt inputs, retrieved context, and token metrics.
+
+
+<img width="1580" height="405" alt="image" src="https://github.com/user-attachments/assets/4a68d848-6e2b-470b-86d6-ec30db56b371" />
 
 🔮 Future Improvements
 
